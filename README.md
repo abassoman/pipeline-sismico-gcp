@@ -12,9 +12,9 @@ USGS → Pub/Sub → BigQuery → BigQuery ML
 Google Cloud, Pub/Sub, BigQuery, BigQuery ML, SQL
 
 ## Modelo
-- Variable a predecir: [variable]
-- Variables de entrada: [variables]
-- Resultado: [métrica y valor]
+- Variable a predecir: 
+- Variables de entrada: 
+- Resultado: 
 
 ## Mi aporte
 Desarrollé el pipeline y el modelo de forma individual.
